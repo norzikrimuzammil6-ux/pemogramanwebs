@@ -1,6 +1,6 @@
 /* 1. CSS Variabel */
 :root {
-    --primary-color:#008080;
+    --primary-color:#0033b4;
     --primary-dark: #005A5A;
     --secondary-color:#1A252C;
     --accent-color:#FF9800;
@@ -24,7 +24,7 @@ body {
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
     color:#1A252C;
-    background-color:#d3e6ea;
+    background-color:#edeffc;
 }
 
 /* 3. LAYOUT CONTAINER */
@@ -37,8 +37,8 @@ body {
 
 /* 4. HEADER */
 header {
-    background-color:rgb(0, 120, 144);
-    color:antiquewhite;
+    background-color:rgb(2, 26, 165);
+    color:white;
     padding: 25px 0;
     text-align: center;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.616);
@@ -178,7 +178,7 @@ main {
     font-size: 0.75rem;
     font-weight: bold;
     text-transform: uppercase;
-    background-color: #E0F2F1;
+    background-color: #b1cadf;
     color: var(--primary-color);
     border-radius: 20px;
     margin-bottom: 12px;
